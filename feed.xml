@@ -2998,5 +2998,14 @@
       <itunes:duration>00:54:42</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>קליפת הציונות והאמת מול הפוליטיקה</title>
+      <description>קליפת הציונות והאמת מול הפוליטיקה</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/rab-glazer/%D7%A7%D7%9C%D7%99%D7%A4%D7%AA%20%D7%94%D7%A6%D7%99%D7%95%D7%A0%D7%95%D7%AA%20%D7%95%D7%94%D7%90%D7%9E%D7%AA%20%D7%9E%D7%95%D7%9C%20%D7%94%D7%A4%D7%95%D7%9C%D7%99%D7%98%D7%99%D7%A7%D7%94.mp3" length="15783716" type="audio/mpeg"/>
+      <guid isPermaLink="false">קליפת הציונות והאמת מול הפוליטיקה.mp3</guid>
+      <pubDate>Tue, 22 Dec 2026 12:20:15 -0000</pubDate>
+      <itunes:duration>00:26:10</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
 </channel>
 </rss>
