@@ -3016,5 +3016,14 @@
       <itunes:duration>01:15:14</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>ברכת אפרים ומנשה .</title>
+      <description>ברכת אפרים ומנשה .</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/rab-glazer/%D7%91%D7%A8%D7%9B%D7%AA%20%D7%90%D7%A4%D7%A8%D7%99%D7%9D%20%D7%95%D7%9E%D7%A0%D7%A9%D7%94%20..mp3" length="49765796" type="audio/mpeg"/>
+      <guid isPermaLink="false">ברכת אפרים ומנשה ..mp3</guid>
+      <pubDate>Thu, 24 Dec 2026 15:08:34 -0000</pubDate>
+      <itunes:duration>01:13:59</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
 </channel>
 </rss>
